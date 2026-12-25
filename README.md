@@ -1,14 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://usagecard.com/u/42745230/codex-usage-dark.svg">
-  <img width="100%" alt="Codex usage excluding cached input" src="https://usagecard.com/u/42745230/codex-usage.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/claude-code-usage-dark.svg">
+  <img width="100%" alt="Claude Code usage excluding cached input" src="./assets/claude-code-usage.svg">
 </picture>
 
 <details>
 <summary>Show usage including cached input</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://usagecard.com/u/42745230/codex-usage-including-cached-dark.svg">
-  <img width="100%" alt="Codex usage including cached input" src="https://usagecard.com/u/42745230/codex-usage-including-cached.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/claude-code-usage-including-cached-dark.svg">
+  <img width="100%" alt="Claude Code usage including cached input" src="./assets/claude-code-usage-including-cached.svg">
 </picture>
 
 </details>
