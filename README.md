@@ -27,3 +27,5 @@
 </picture>
 
 </details>
+
+<sub><a href="https://usagecard.com">Make your own card, free</a></sub>
